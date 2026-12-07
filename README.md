@@ -1,5 +1,3 @@
-![Profile Views](https://www.williamguerrand.com/api/counter?username=kareemNagah)
-
 
 <div align="center">
 
